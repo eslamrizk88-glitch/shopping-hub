@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useMemo, useState } from 'react';
+import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { DashboardData } from '@/lib/utils/types';
 
 type DashboardStore = {
@@ -15,6 +15,11 @@ const DashboardContext = createContext<DashboardStore | null>(null);
 export function DashboardProvider({ children }: { children: React.ReactNode }) {
   const [data, setData] = useState<DashboardData | null>(null);
   const [locale, setLocale] = useState<'en' | 'ar'>('en');
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
+  }, [locale]);
 
   const value = useMemo(() => ({ data, setData, locale, setLocale }), [data, locale]);
   return <DashboardContext.Provider value={value}>{children}</DashboardContext.Provider>;

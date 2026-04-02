@@ -12,6 +12,7 @@ A production-oriented, enterprise-style analytics platform that ingests Excel/CS
 - AI-style data-driven insight generation (executive + analyst mode + anomaly notes).
 - Data quality profiling panel with issues and recommended actions.
 - Executive dashboard UI with premium card layout, motion, ECharts visualization, and AG Grid drill-down.
+- Premium executive visual direction: layered cards, restrained motion, refined shadows, polished spacing, and professional light/dark themes.
 - Templates save/load API and UI.
 - Audit log API and UI.
 - i18n scaffolding (English/Arabic), theme presets, dark mode support.
