@@ -1,0 +1,11 @@
+Transaction ID,Posted Date,Country,Branch,Status,Customer Segment,Amount,Risk Score,Case Type
+TX-1001,2025-01-01,UAE,Dubai,Open,Corporate,120000,68,AML Review
+TX-1002,2025-01-02,UAE,Abu Dhabi,Closed,Retail,18000,22,Operations
+TX-1003,2025-01-03,KSA,Riyadh,Processed,Corporate,56000,44,Compliance
+TX-1004,2025-01-04,KSA,Jeddah,Open,SME,34000,71,Fraud Monitoring
+TX-1005,2025-01-05,Qatar,Doha,Processed,Corporate,88000,49,Audit
+TX-1006,2025-01-06,Qatar,Doha,Closed,Retail,9700,15,Operations
+TX-1007,2025-01-07,UAE,Dubai,Open,Corporate,210000,82,AML Review
+TX-1008,2025-01-08,Bahrain,Manama,Processed,SME,26000,55,Compliance
+TX-1009,2025-01-09,Bahrain,Manama,Closed,Retail,14300,18,Operations
+TX-1010,2025-01-10,Kuwait,Kuwait City,Open,Corporate,132000,76,Risk Escalation
